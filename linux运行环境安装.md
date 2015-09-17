@@ -1,7 +1,7 @@
 #一、安装JDK  
 
 1、下载jdk-7-linux-i586.tar.gz  
-wget -c  <http://download.oracle.com/otn-pub/java/jdk/7/jdk-7-linux-i586.tar.gz>  
+wget -c  tab http://download.oracle.com/otn-pub/java/jdk/7/jdk-7-linux-i586.tar.gz  
 (注：如果下载不下来，建议使用迅雷下载，然后拷贝到Linux系统上。)  
 
 2、解压安装  
@@ -72,7 +72,7 @@ Using JAVA_HOME: /usr/java/jdk1.6.0_01
 
 安装环境：使用shell 命令  
 
-2、在<http://dev.mysql.com/downloads/mysql/>上面下载系统对应的rpm包。目前只需要server、client、devel三项。  
+2、在~http://dev.mysql.com/downloads/mysql/上面下载系统对应的rpm包。目前只需要server、client、devel三项。  
 
 下载后，在服务器上执行指令：rpm -ivh MySQL-server(client、devel)-***-[version].rpm  
 
