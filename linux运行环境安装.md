@@ -1,4 +1,4 @@
-一、安装JDK  
+#一、安装JDK  
 
 1、下载jdk-7-linux-i586.tar.gz  
 wget -c http://download.oracle.com/otn-pub/java/jdk/7/jdk-7-linux-i586.tar.gz  
@@ -43,14 +43,14 @@ export JAVA_HOME JAVA_BIN PATH CLASSPATH
     # . /etc/profile或source /etc/profile  
 注意: . 和 /etc/profile 有空格.  
 
-二、安装Tomcat  
+#二、安装Tomcat  
 
 1、下载apache-tomcat-6.0.41.tar.gz  
 2、    #tar -zxvf apache-tomcat-6.0.41.tar.gz ；//解压  
 3、    #cp -R apache-tomcat-6.0.41 /usr/local/tomcat ；  
 //拷贝apache-tomcat-6.0.41到/usr/local/下并重命名为tomcat  
 
-—————————————————上下是不同的方式———————————————————  
+—————上下是不同的方式—————-  
 
 1、安装zip和unzip服务：yum install -y unzip zip  
 2、下载apache-tomcat-6.0.41.zip  
@@ -66,7 +66,7 @@ Using JAVA_HOME: /usr/java/jdk1.6.0_01
 
 到此tomcat已经安装完成，现在使用浏览器访问 http://localhost:8080，出现tomcat默认页面，说明已经安装成功。  
 
-三、安装MYSQL  
+#三、安装MYSQL  
 
 1、系统版本：centos7.0 4核16G 64位操作系统  
 
@@ -106,7 +106,7 @@ create user jfq001 identified by '20150707';
 grant select, insert, update, delete on jfq_online.* TO jfq001@'%' identified by '20150707';  
 flush privileges;  
 
-四、在服务器和本机之间传输文件  
+#四、在服务器和本机之间传输文件  
 
 1、从服务器下载  
 scp hi@10.10.30.10:/opt/logs/tomcat/app/tomcat_stk_nm/stk-time.log /Users/hvvi/Desktop  
@@ -117,6 +117,13 @@ scp -r /Users/hddvvi/Desktop/load hi@10.10.30.10:/opt/logs/tomcat/app/tomcat_stk
 备注：  
 -r 表示上传的是文件夹。  
 
-五、在服务器上查找文件的指令  
+#五、Linux的常用指令  
 
-在确定好这之后，需要执行命令：find / -name mysql   来寻找mysql-server的安装位置  
+1、文件查询  
+find / -name mysql   来寻找mysql-server的安装位置  
+
+2、端口查看  
+lsof -i:8080
+
+3、停止pid对应的程序  
+kill -9 pid    
