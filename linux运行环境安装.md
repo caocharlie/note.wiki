@@ -22,7 +22,7 @@ source ~/.bashrc
 ——————上下是不同的方式——————  
 
 1、创建安装目录，在/usr/java下建立安装路径，并将文件考到该路径下：  
-<# mkdir /usr/java>  
+    # mkdir /usr/java  
 
 2、jdk-6u45-linux-x64.bin 这个是自解压的文件，在linux上安装如下：  
 <# chmod 755 jdk-6u45-linux-x64.bin>  
