@@ -101,15 +101,34 @@ net start mysql
 MySQL 服务正在启动 .
 MySQL 服务已经启动成功。
 
-**七、更改eclipse主题为黑色护眼模式**
+**七、设置eclipse的注释模板**
 
-1、改变编辑区域的背景色
-在Eclipse的Market里面搜索“eclipse color theme插件”来安装
-中间会有同意，重启eclipse等操作。安装完成后，进入eclipse
-Preference->General->Apperance->Color Scheme 例：选择的是Oblivion
+1、菜单位置：Window --> Preferences --> Java --> Code Style --> Code Templates
 
-2、改变四周框框的颜色
-去https://github.com/eclipse-color-theme/eclipse-ui-themes
-下载Installation位置的压缩包，然后将解压后的jar文件拖到eclipse目录下的dropins目录即可
-在Preference->General->Apperance中，选择主题为Dark Juno
-最后，重启Eclipse。
+2、类注释
+Comment ==> Types
+/**  
+ * @ClassName: ${type_name}
+ * @Description: ${todo}(这个文件的作用)
+ * @author caoshuo@sohu.com  
+ * @date ${date} ${time}
+ * @since V1.0 
+ */
+ 
+3、方法注释
+Comment ==> Methods
+/**
+ * @Title: ${enclosing_method}
+ * @Description: ${todo}(这个方法的作用)
+ * ${tags}
+ */
+
+4、新文件的注释
+Code ==> New Java File
+/**  
+ * @ClassName: ${type_name}
+ * @Description: ${todo}(这个文件的作用)
+ * @author caoshuo@sohu.com  
+ * @date ${date} ${time}
+ * @since V1.0 
+ */ 
