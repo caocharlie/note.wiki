@@ -19,14 +19,14 @@ export PATH=${JAVA_HOME}/bin:$PATH
 保存退出，输入以下命令使之立即生效。  
 source ~/.bashrc  
 
-—————————————————上下是不同的方式———————————————————  
+——————上下是不同的方式——————  
 
 1、创建安装目录，在/usr/java下建立安装路径，并将文件考到该路径下：  
-# mkdir /usr/java  
+<# mkdir /usr/java>  
 
 2、jdk-6u45-linux-x64.bin 这个是自解压的文件，在linux上安装如下：  
-# chmod 755 jdk-6u45-linux-x64.bin  
-# ./jdk-6u45-linux-x64.bin （注意，这个步骤一定要在jdk-6u45-linux-x64.bin所在目录下）  
+<# chmod 755 jdk-6u45-linux-x64.bin>  
+<# ./jdk-6u45-linux-x64.bin> （注意，这个步骤一定要在jdk-6u45-linux-x64.bin所在目录下）  
 在按提示输入yes后，jdk被解压。  
 出现一行字：Do you aggree to the above license terms? [yes or no]  
 安装程序在问您是否愿意遵守刚才看过的许可协议。当然要同意了，输入”y” 或 “yes” 回车。  
