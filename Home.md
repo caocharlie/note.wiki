@@ -101,7 +101,7 @@ net start mysql
 MySQL 服务正在启动 .
 MySQL 服务已经启动成功。
 
-**七、更改eclipse主题为黑色挤眼模式**
+**七、更改eclipse主题为黑色护眼模式**
 
 1、改变编辑区域的背景色
 在Eclipse的Market里面搜索“eclipse color theme插件”来安装
