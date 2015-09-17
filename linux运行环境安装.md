@@ -25,14 +25,14 @@ source ~/.bashrc
     # mkdir /usr/java  
 
 2、jdk-6u45-linux-x64.bin 这个是自解压的文件，在linux上安装如下：  
-<# chmod 755 jdk-6u45-linux-x64.bin>  
-<# ./jdk-6u45-linux-x64.bin> （注意，这个步骤一定要在jdk-6u45-linux-x64.bin所在目录下）  
+    # chmod 755 jdk-6u45-linux-x64.bin  
+    # ./jdk-6u45-linux-x64.bin （注意，这个步骤一定要在jdk-6u45-linux-x64.bin所在目录下）  
 在按提示输入yes后，jdk被解压。  
 出现一行字：Do you aggree to the above license terms? [yes or no]  
 安装程序在问您是否愿意遵守刚才看过的许可协议。当然要同意了，输入”y” 或 “yes” 回车。  
  
 3、配置  
-#vi /etc/profile  
+    #vi /etc/profile  
 在里面添加如下内容  
 export JAVA_HOME=/usr/java/jdk1.6.0_45  
 export JAVA_BIN=/usr/java/jdk1.6.0_45/bin  
@@ -40,14 +40,14 @@ export PATH=$PATH:$JAVA_HOME/bin
 export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar  
 export JAVA_HOME JAVA_BIN PATH CLASSPATH  
 让/etc/profile文件修改后立即生效 ,可以使用如下命令:  
-# . /etc/profile或source /etc/profile  
+    # . /etc/profile或source /etc/profile  
 注意: . 和 /etc/profile 有空格.  
 
 二、安装Tomcat  
 
 1、下载apache-tomcat-6.0.41.tar.gz  
-2、#tar -zxvf apache-tomcat-6.0.41.tar.gz ；//解压  
-3、#cp -R apache-tomcat-6.0.41 /usr/local/tomcat ；  
+2、    #tar -zxvf apache-tomcat-6.0.41.tar.gz ；//解压  
+3、    #cp -R apache-tomcat-6.0.41 /usr/local/tomcat ；  
 //拷贝apache-tomcat-6.0.41到/usr/local/下并重命名为tomcat  
 
 —————————————————上下是不同的方式———————————————————  
