@@ -68,37 +68,59 @@ Using JAVA_HOME: /usr/java/jdk1.6.0_01
 
 #三、安装MYSQL  
 
-1、系统版本：centos7.0 4核16G 64位操作系统  
+1、准备
+系统版本：centos7.0 4核16G 64位操作系统  
+下载地址：http://dev.mysql.com/downloads/mysql/
+数据库版本：mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz
+据说此包不再需要make编译源代码,之前有些低版本的需要先cmake,再make & make install
 
-安装环境：使用shell 命令  
+2、解压到/opt目录
+cd /opt
+tar -zxvf mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz
+mv mysql-5.6.27-linux-glibc2.5-x86_64 mysql-5.6.27
 
-2、在<code>http://dev.mysql.com/downloads/mysql/</code>上面下载系统对应的rpm包。目前只需要server、client、devel三项。  
+3、添加用户与组
+groupadd mysql
+useradd -r -g mysql mysql
+chown -R mysql:mysql mysql-5.6.27
 
-下载后，在服务器上执行指令：rpm -ivh MySQL-server(client、devel)-***-[version].rpm  
+4、安装数据库
+su mysql
+cd /opt/mysql-5.6.27/scripts
+./mysql_install_db --user=mysql --basedir=/opt/mysql-5.6.27 --datadir=/opt/mysql-5.6.27/data
+exit
 
-安装时会有进度条，显示“正在安装…”等信息。  
+5、修改配置文件
+cd /opt/mysql-5.6.27/support-files
+cp my-default.cnf /etc/my.cnf
+cp mysql.server /etc/init.d/mysql
+vim /etc/init.d/mysql          #若mysql的安装目录是/usr/local/mysql,则可省略此步
+修改文件中的两个变更值
+basedir=/opt/mysql-5.6.27
+datadir=/opt/mysql-5.6.27/data
 
-3、安装完成后，执行指令：service mysql status，应该会显示[FALIED]或其他未启动的提示信息。  
+6、配置环境变量
+vi /etc/profile
+export MYSQL_HOME="/opt/mysql-5.6.27"
+export PATH="$PATH:$MYSQL_HOME/bin"
+保存退出
 
-执行：service mysql start。之后会显示启动状态为[OK]。  
 
-4、启动后可执行指令：cat /root/.mysql_secret  #查看root账号密码  
+7、添加到自启服务
+chkconfig --add mysql
+chkconfig mysql on
 
-5、然后本地登录mysql：mysql -uroot -p[刚才查看到的随机密码]  
+8、启动
+service mysql start
 
-进入“mysql>”界面，只能执行：SET PASSWORD=PASSWORD('mypassword');  
+9、登录mysql及改密码与配置远程访问
+mysqladmin -u root password 'your_password'     #修改root用户密码
+mysql -u root -p     #登录mysql,需要输入密码
+mysql>GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'your_password' WITH GRANT OPTION;     #允许root用户远程访问
+mysql>FLUSH PRIVILEGES;     #刷新权限
+mysql>exit
 
-然后：quit; 退出。  
-
-6、再次进入“mysql>”界面，配置MySQL允许远程登录:  
-
-mysql -uroot -pmypassword;  
-use mysql;  
-grant all privileges on *.* to root@'%' identified by 'mypassowrd';  
-flush privileges;  
-select Host, User, Password from user;  
-
-7、创建新用户并授权  
+10、创建新用户并授权  
 create user jfq_admin identified by 'jfq0707';  
 grant all privileges on jfq_online.* to jfq_admin@'%' identified by 'jfq0707';  
 flush privileges;  
