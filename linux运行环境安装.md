@@ -68,60 +68,59 @@ Using JAVA_HOME: /usr/java/jdk1.6.0_01
 
 #三、安装MYSQL  
 
-1、准备
-系统版本：centos7.0 4核16G 64位操作系统  
-下载地址：http://dev.mysql.com/downloads/mysql/
-数据库版本：mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz
-据说此包不再需要make编译源代码,之前有些低版本的需要先cmake,再make & make install
+1、准备  
+系统版本：centos7.0 4核16G 64位操作系统   
+下载地址：http://dev.mysql.com/downloads/mysql/  
+数据库版本：mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz  
+据说此包不再需要make编译源代码,之前有些低版本的需要先cmake,再make & make install  
 
-2、解压到/opt目录
-cd /opt
-tar -zxvf mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz
-mv mysql-5.6.27-linux-glibc2.5-x86_64 mysql-5.6.27
+2、解压到/opt目录  
+cd /opt  
+tar -zxvf mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz  
+mv mysql-5.6.27-linux-glibc2.5-x86_64 mysql-5.6.27  
 
-3、添加用户与组
-groupadd mysql
-useradd -r -g mysql mysql
-chown -R mysql:mysql mysql-5.6.27
+3、添加用户与组  
+groupadd mysql  
+useradd -r -g mysql mysql  
+chown -R mysql:mysql mysql-5.6.27  
 
-4、安装数据库
-su mysql
-cd /opt/mysql-5.6.27/scripts
-./mysql_install_db --user=mysql --basedir=/opt/mysql-5.6.27 --datadir=/opt/mysql-5.6.27/data
-exit
+4、安装数据库  
+su mysql  
+cd /opt/mysql-5.6.27/scripts  
+./mysql_install_db --user=mysql --basedir=/opt/mysql-5.6.27 --datadir=/opt/mysql-5.6.27/data  
+exit  
 
-5、修改配置文件
-cd /opt/mysql-5.6.27/support-files
-cp my-default.cnf /etc/my.cnf
-cp mysql.server /etc/init.d/mysql
-vim /etc/init.d/mysql          #若mysql的安装目录是/usr/local/mysql,则可省略此步
-修改文件中的两个变更值
-basedir=/opt/mysql-5.6.27
-datadir=/opt/mysql-5.6.27/data
+5、修改配置文件  
+cd /opt/mysql-5.6.27/support-files  
+cp my-default.cnf /etc/my.cnf  
+cp mysql.server /etc/init.d/mysql  
+vim /etc/init.d/mysql          #若mysql的安装目录是/usr/local/mysql,则可省略此步  
+修改文件中的两个变更值  
+basedir=/opt/mysql-5.6.27  
+datadir=/opt/mysql-5.6.27/data  
 
-6、配置环境变量
-vi /etc/profile
-export MYSQL_HOME="/opt/mysql-5.6.27"
-export PATH="$PATH:$MYSQL_HOME/bin"
-保存退出
+6、配置环境变量  
+vi /etc/profile  
+export MYSQL_HOME="/opt/mysql-5.6.27"  
+export PATH="$PATH:$MYSQL_HOME/bin"  
+保存退出  
 
+7、添加到自启服务  
+chkconfig --add mysql  
+chkconfig mysql on  
 
-7、添加到自启服务
-chkconfig --add mysql
-chkconfig mysql on
+8、启动  
+service mysql start  
 
-8、启动
-service mysql start
+9、登录mysql及改密码与配置远程访问  
+mysqladmin -u root password 'your_password'     #修改root用户密码  
+mysql -u root -p     #登录mysql,需要输入密码  
+mysql>GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'your_password' WITH GRANT OPTION;     #允许root用户远程访问  
+mysql>FLUSH PRIVILEGES;     #刷新权限  
+mysql>exit  
 
-9、登录mysql及改密码与配置远程访问
-mysqladmin -u root password 'your_password'     #修改root用户密码
-mysql -u root -p     #登录mysql,需要输入密码
-mysql>GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'your_password' WITH GRANT OPTION;     #允许root用户远程访问
-mysql>FLUSH PRIVILEGES;     #刷新权限
-mysql>exit
-
-10、创建新用户并授权  
-create user jfq_admin identified by 'jfq0707';  
+10、创建新用户并授权   
+create user jfq_admin identified by 'jfq0707';   
 grant all privileges on jfq_online.* to jfq_admin@'%' identified by 'jfq0707';  
 flush privileges;  
 create user jfq001 identified by '20150707';  
