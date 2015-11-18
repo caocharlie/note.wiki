@@ -11,7 +11,7 @@ sudo tar -zxvf ./jdk-8u65-linux-x64.tar.gz  -C /opt/java
 
 3、修改环境变量  
 vim ~/.bashrc  
-添加：
+添加以下内容：  
 export JAVA_HOME=/opt/java/jdk1.8.0_65  
 export JRE_HOME=${JAVA_HOME}/jre  
 export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib  
