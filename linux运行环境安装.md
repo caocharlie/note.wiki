@@ -45,8 +45,8 @@ export JAVA_HOME JAVA_BIN PATH CLASSPATH
 
 #二、安装Tomcat  
 
-1、下载apache-tomcat-8.0.28.tar.gz    
-2、    #tar -zxvf apache-tomcat-8.0.28.tar.gz ；//解压   
+1、下载 apache-tomcat-8.0.28.tar.gz    
+2、解压 #tar -zxvf apache-tomcat-8.0.28.tar.gz    
 
 —————上下是不同的方式—————-  
 
