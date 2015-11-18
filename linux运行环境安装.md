@@ -1,18 +1,18 @@
 #一、安装JDK  
 
-1、下载jdk-7-linux-i586.tar.gz  
-wget -c <code>http://download.oracle.com/otn-pub/java/jdk/7/jdk-7-linux-i586.tar.gz</code>  
+1、下载jdk-8u65-linux-x64.tar.gz  
+wget -c <code>http://download.oracle.com/otn-pub/java/jdk/8u65-b17/jdk-8u65-linux-x64.tar.gz</code>  
 (注：如果下载不下来，建议使用迅雷下载，然后拷贝到Linux系统上。)  
 
-2、解压安装  
-sudo tar zxvf ./jdk-7-linux-i586.tar.gz  -C /usr/lib/jvm  
-cd /usr/lib/jvm  
-sudo mv jdk1.7.0/ java-7-sun  
+2、解压安装
+cd /opt  
+mkdir java  
+sudo tar -zxvf ./jdk-8u65-linux-x64.tar.gz  -C /opt/java   
 
 3、修改环境变量  
 vim ~/.bashrc  
 添加：
-export JAVA_HOME=/usr/lib/jvm/java-7-sun  
+export JAVA_HOME=/opt/java/jdk1.8.0_65 
 export JRE_HOME=${JAVA_HOME}/jre  
 export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib  
 export PATH=${JAVA_HOME}/bin:$PATH  
