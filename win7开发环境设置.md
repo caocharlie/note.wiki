@@ -83,7 +83,7 @@ link文件内容格式为：path=myplugins/xxx
 **六、安装MySQL**
 
 1、修改MYSQL配置文件
-打开mysql的my-devault.ini，在最下面添加如下内容：
+打开mysql的my-devault.ini，在最下面添加如下内容：  
 port = 3306  
 basedir="E:/dev-tools/mysql-5.6.26-winx64"  
 datadir="E:/dev-tools/mysql-5.6.26-winx64/data"  
