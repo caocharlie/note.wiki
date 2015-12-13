@@ -84,11 +84,11 @@ link文件内容格式为：path=myplugins/xxx
 
 1、修改MYSQL配置文件
 打开mysql的my-devault.ini，在最下面添加如下内容：
-port = 3306
-basedir="E:/dev-tools/mysql-5.6.26-winx64"
-datadir="E:/dev-tools/mysql-5.6.26-winx64/data"
-character-set-server=utf8
-default-storage-engine=INNODB
+port = 3306  
+basedir="E:/dev-tools/mysql-5.6.26-winx64"  
+datadir="E:/dev-tools/mysql-5.6.26-winx64/data"  
+character-set-server=utf8  
+default-storage-engine=INNODB  
 
 2、安装MYSQL服务
 以管理员身份运行cmd（一定要用管理员身份运行，不然权限不够）
