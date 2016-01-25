@@ -14,7 +14,7 @@ mvn install:install-file
 Xml代码  
 
 `<dependency>`   
-    \<groupId\>net.sourceforge.pinyin4j\</groupId\>   
-    <artifactId>pinyin4j</artifactId>  
-    <version>2.5.0</version>  
-</dependency>  
+    `<groupId>net.sourceforge.pinyin4j</groupId\>`  
+    `<artifactId>pinyin4j</artifactId>`  
+    `<version>2.5.0</version>`  
+`</dependency>`  
