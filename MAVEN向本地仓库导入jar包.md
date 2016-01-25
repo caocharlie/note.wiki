@@ -13,8 +13,8 @@ mvn install:install-file
 3、增加pom.xml文件配置： 
 Xml代码  
 
-<dependency>  
-    <groupId>net.sourceforge.pinyin4j</groupId>  
+`<dependency>`   
+    \<groupId\>net.sourceforge.pinyin4j\</groupId\>   
     <artifactId>pinyin4j</artifactId>  
     <version>2.5.0</version>  
 </dependency>  
