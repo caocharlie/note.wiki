@@ -78,6 +78,7 @@ external_url='192.168.1.49'。
 /var/opt/gitlab/gitlab-rails/etc/database.yml  
 /var/opt/gitlab/gitlab-shell/config.yml  
 
+重启指令：gitlab-ctl restart  
 
 三、修改相关端口  
 
