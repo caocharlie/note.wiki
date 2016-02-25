@@ -75,10 +75,10 @@ external_url='192.168.1.49'。
 
 4、修改配置文件，改变工程生成的URL
 
-/var/opt/gitlab/gitlab-rails/etc/gitlab.yml
-/var/opt/gitlab/gitlab-rails/etc/resque.yml
-/var/opt/gitlab/gitlab-rails/etc/database.yml
-/var/opt/gitlab/gitlab-shell/config.yml
+/var/opt/gitlab/gitlab-rails/etc/gitlab.yml  
+/var/opt/gitlab/gitlab-rails/etc/resque.yml  
+/var/opt/gitlab/gitlab-rails/etc/database.yml  
+/var/opt/gitlab/gitlab-shell/config.yml  
 
 
 三、修改相关端口
