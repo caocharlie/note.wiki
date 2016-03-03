@@ -1,6 +1,7 @@
+<code>
 #方法一：  
 if ls *.c >/dev/null 2>&1;then  
-
+</code>
 #方法二：  
 files=$(ls *.log 2> /dev/null | wc -l)  
 
