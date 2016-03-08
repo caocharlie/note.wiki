@@ -26,6 +26,10 @@
       此时可以使用系统用户登陆pg：sudo -u username psql postgres  
       然后再执行：ALTER USER mydb_user WITH SUPERUSER;  
       
+    9、还可能需要：rake bower:install。如果提示指令不对。则安装npm  
+      brew install node会安装node和npm。  
+      之后再：npm install bower -g 和 rake bower:install。
+
 
 
 
