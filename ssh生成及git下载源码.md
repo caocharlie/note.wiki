@@ -16,4 +16,20 @@
     6、还可能出现需要安装command line tools的要求，可以执行指令：  
       xcode-select --install  
 
+    7、启动工程前应该先初始化数据库：rake db:migrate  
+      此时可能会提示没有role之类的。需要创建用户及数据库，指令如下：  
+      启动：pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start  
+      创建用户：createuser username -P  
+      创建库：createdb dbname -O username -E UTF8 -e
+
+    8、再次rake，可能会提示：permission denied to create extension "uuid-ossp"  
+      此时可以使用系统用户登陆pg：sudo -u username psql postgres  
+      然后再执行：ALTER USER mydb_user WITH SUPERUSER;  
+      
+
+
+
+
+
+
       
