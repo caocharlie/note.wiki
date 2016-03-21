@@ -106,7 +106,7 @@ MySQL 服务已经启动成功。
 1、菜单位置：Window --> Preferences --> Java --> Code Style --> Code Templates
 
 2、类注释
-Comment ==> Types
+Comment ==> Types  
 /**  
  * @ClassName: ${type_name}
  * @Description: ${todo}(这个文件的作用)
@@ -116,7 +116,7 @@ Comment ==> Types
  */
  
 3、方法注释
-Comment ==> Methods
+Comment ==> Methods  
 /**
  * @Title: ${enclosing_method}
  * @Description: ${todo}(这个方法的作用)
@@ -124,7 +124,7 @@ Comment ==> Methods
  */
 
 4、新文件的注释
-Code ==> New Java File
+Code ==> New Java File  
 /**  
  * @ClassName: ${type_name}
  * @Description: ${todo}(这个文件的作用)
