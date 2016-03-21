@@ -107,6 +107,7 @@ MySQL 服务已经启动成功。
 
 2、类注释
 Comment ==> Types  
+```
 /**  
  * @ClassName: ${type_name}
  * @Description: ${todo}(这个文件的作用)
@@ -114,7 +115,7 @@ Comment ==> Types
  * @date ${date} ${time}
  * @since V1.0 
  */
- 
+ ```
 3、方法注释
 Comment ==> Methods  
 ```
@@ -126,10 +127,12 @@ Comment ==> Methods
 ```
 4、新文件的注释
 Code ==> New Java File  
-    /**  
-     * @ClassName: ${type_name}
-     * @Description: ${todo}(这个文件的作用)
-     * @author caoshuo@sohu.com  
-     * @date ${date} ${time}
-     * @since V1.0 
-     */ 
+```
+/**  
+ * @ClassName: ${type_name}
+ * @Description: ${todo}(这个文件的作用)
+ * @author caoshuo@sohu.com  
+ * @date ${date} ${time} 
+ * @since V1.0 
+ */  
+```
