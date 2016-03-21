@@ -117,18 +117,19 @@ Comment ==> Types
  
 3、方法注释
 Comment ==> Methods  
+```
 /**
  * @Title: ${enclosing_method}
  * @Description: ${todo}(这个方法的作用)
  * ${tags}
  */
-
+```
 4、新文件的注释
 Code ==> New Java File  
-        /**  
-         * @ClassName: ${type_name}
-         * @Description: ${todo}(这个文件的作用)
-         * @author caoshuo@sohu.com  
-         * @date ${date} ${time}
-         * @since V1.0 
-         */ 
+    /**  
+     * @ClassName: ${type_name}
+     * @Description: ${todo}(这个文件的作用)
+     * @author caoshuo@sohu.com  
+     * @date ${date} ${time}
+     * @since V1.0 
+     */ 
