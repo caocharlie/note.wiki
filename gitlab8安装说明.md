@@ -16,7 +16,9 @@ sudo systemctl reload firewalld
 1、安装postfix时可能会提示已经安装，但启动时出错，提示:
 Job for postfix.service failed. See 'systemctl status postfix.service' and 'journalctl -xn' for details.  
 可能IPv6的问题，使用vim打开/etc/hosts文件，将里面关于的IPV6的设定注释掉后，启动成功。  
+```
 #::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
+```
 2、重启防火墙可能会提示未启动。  
 此时可以先使用start启动防火墙，再执行add-service，之后再reload即可。  
 
@@ -41,4 +43,6 @@ sudo gitlab-ctl reconfigure
 ```
 说明：
 1、安装后的位置应该是：/opt/gitlab  
+2、安装后可以使用以下帐号登录：root/5iveL!fe  
+
 
