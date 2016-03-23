@@ -1,7 +1,7 @@
 ### 写在前面
   这里执行的指令都是copy自[gitlab官网](https://about.gitlab.com/downloads)或者[gitlab中文网](http://www.gitlab.cc/downloads)。  
 
-一、安装依赖  
+###一、安装依赖  
 ```
 sudo yum install curl policycoreutils openssh-server openssh-clients
 sudo systemctl enable sshd
@@ -15,7 +15,30 @@ sudo systemctl reload firewalld
 说明：  
 1、安装postfix时可能会提示已经安装，但启动时出错，提示:
 Job for postfix.service failed. See 'systemctl status postfix.service' and 'journalctl -xn' for details.  
-可能IPv6的问题，使用vim打开/etc/hosts文件，将里面关于的IPV6的设定注释掉后，启动成功。
+可能IPv6的问题，使用vim打开/etc/hosts文件，将里面关于的IPV6的设定注释掉后，启动成功。  
+#::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
+2、重启防火墙可能会提示未启动。  
+此时可以先使用start启动防火墙，再执行add-service，之后再reload即可。  
+
+###二、下载gitlab安装包  
+指令1：  
 ```
-#::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+curl -sS https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.rpm.sh | sudo bash
+sudo yum install gitlab-ce
 ```
+指令2：
+```
+curl -LJO https://mirror.tuna.tsinghua.edu.cn/gitlab-ce/yum/el7/gitlab-ce-8.5.8-ce.0.el7.x86_64.rpm
+rpm -i gitlab-ce-8.5.8-ce.0.el7.x86_64.rpm
+```
+说明：
+1、执行指令1时，不管是按照官网还是中文网都显示连接超时或者404，所以采用网站推荐的第二种方法，即指令2的方式。  
+2、指令2去掉的url后面的download，理由未知，原因是加上download每次都下载失败。  
+
+###三、安装并配置gitlab
+```
+sudo gitlab-ctl reconfigure
+```
+说明：
+1、安装后的位置应该是：/opt/gitlab  
+
