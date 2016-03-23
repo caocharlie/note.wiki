@@ -41,8 +41,9 @@ rpm -i gitlab-ce-8.5.8-ce.0.el7.x86_64.rpm
 ```
 sudo gitlab-ctl reconfigure
 ```
-说明：
+说明：  
 1、安装后的位置应该是：/opt/gitlab  
 2、安装后可以使用以下帐号登录：root/5iveL!fe  
 
-
+###其他配置
+请参考[gitlab安装指南](https://github.com/account4github/note/wiki/gitlab%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)
