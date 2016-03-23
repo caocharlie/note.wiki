@@ -13,10 +13,8 @@ sudo firewall-cmd --permanent --add-service=http
 sudo systemctl reload firewalld
 ```
 说明：  
-1、安装postfix时可能会提示已经安装，但启动时出错，提示  
-```
-Job for postfix.service failed. See 'systemctl status postfix.service' and 'journalctl -xn' for details.
-```
+1、安装postfix时可能会提示已经安装，但启动时出错，提示:
+Job for postfix.service failed. See 'systemctl status postfix.service' and 'journalctl -xn' for details.  
 可能IPv6的问题，使用vim打开/etc/hosts文件，将里面关于的IPV6的设定注释掉后，启动成功。
 ```
 #::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
