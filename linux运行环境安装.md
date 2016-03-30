@@ -15,9 +15,9 @@ sudo tar -zxvf ./jdk-8u65-linux-x64.tar.gz  -C /opt/java
 vim ~/.bashrc  
 添加以下内容：  
 `
-export JAVA_HOME=/opt/java/jdk1.8.0_65  
-export JRE_HOME=${JAVA_HOME}/jre  
-export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib  
+export JAVA_HOME=/opt/java/jdk1.8.0_65   
+export JRE_HOME=${JAVA_HOME}/jre   
+export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib   
 export PATH=${JAVA_HOME}/bin:$PATH  
 `
 保存退出，输入以下命令使之立即生效。  
