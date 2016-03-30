@@ -1,3 +1,4 @@
+### 一、脚本
 `#!/bin/sh`  
 `# 判断文件是否存在`  
 `# link：www.jufenqi.com`  
@@ -41,3 +42,14 @@
 
 `mysqldump -uroot test > ${newFile}`  
 `echo "database:test backup success."`  
+
+###二、crontab
+```
+vim /etc/crontab
+
+#add by caoshuo at 20160303 for backup mysqldb
+#每天早上6点备份一次数据库
+0 6 * * * root /opt/shelltest/test1.sh  
+
+service crond restart
+```
