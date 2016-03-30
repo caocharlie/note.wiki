@@ -117,19 +117,23 @@ chkconfig mysql on
 service mysql start  
 
 9、登录mysql及改密码与配置远程访问  
+`
 mysqladmin -u root password 'your_password'     #修改root用户密码  
 mysql -u root -p     #登录mysql,需要输入密码  
 mysql>GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'your_password' WITH GRANT OPTION;     #允许root用户远程访问  
 mysql>FLUSH PRIVILEGES;     #刷新权限  
 mysql>exit  
+`
 
 10、创建新用户并授权   
+`
 create user jfq_admin identified by 'jfq0707';   
 grant all privileges on jfq_online.* to jfq_admin@'%' identified by 'jfq0707';  
 flush privileges;  
 create user jfq001 identified by '20150707';  
 grant select, insert, update, delete on jfq_online.* TO jfq001@'%' identified by '20150707';  
 flush privileges;  
+`
 
 #四、在服务器和本机之间传输文件  
 
