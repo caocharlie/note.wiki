@@ -14,12 +14,12 @@ sudo tar -zxvf ./jdk-8u65-linux-x64.tar.gz  -C /opt/java
 3、修改环境变量  
 vim ~/.bashrc  
 添加以下内容：  
-
+```
 export JAVA_HOME=/opt/java/jdk1.8.0_65   
 export JRE_HOME=${JAVA_HOME}/jre   
 export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib   
 export PATH=${JAVA_HOME}/bin:$PATH  
-
+```
 保存退出，输入以下命令使之立即生效。  
 source ~/.bashrc  
 
@@ -38,13 +38,13 @@ source ~/.bashrc
 3、配置  
     #vi /etc/profile  
 在里面添加如下内容  
-
+```
 export JAVA_HOME=/usr/java/jdk1.6.0_45  
 export JAVA_BIN=/usr/java/jdk1.6.0_45/bin  
 export PATH=$PATH:$JAVA_HOME/bin  
 export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar  
 export JAVA_HOME JAVA_BIN PATH CLASSPATH  
-
+```
 让/etc/profile文件修改后立即生效 ,可以使用如下命令:  
     # . /etc/profile或source /etc/profile  
 注意: . 和 /etc/profile 有空格.  
@@ -95,13 +95,16 @@ cd /opt/mysql-5.6.27/scripts
 exit  
 
 5、修改配置文件  
+```
 cd /opt/mysql-5.6.27/support-files  
 cp my-default.cnf /etc/my.cnf  
 cp mysql.server /etc/init.d/mysql  
-vim /etc/init.d/mysql          #若mysql的安装目录是/usr/local/mysql,则可省略此步  
-修改文件中的两个变更值  
+
+#修改文件中的两个变更值 （若mysql的安装目录是/usr/local/mysql,则可省略此步）
+vim /etc/init.d/mysql          
 basedir=/opt/mysql-5.6.27  
 datadir=/opt/mysql-5.6.27/data  
+```
 
 6、配置环境变量  
 vi /etc/profile  
@@ -117,23 +120,23 @@ chkconfig mysql on
 service mysql start  
 
 9、登录mysql及改密码与配置远程访问  
-`
+```
 mysqladmin -u root password 'your_password'     #修改root用户密码  
 mysql -u root -p     #登录mysql,需要输入密码  
 mysql>GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'your_password' WITH GRANT OPTION;     #允许root用户远程访问  
 mysql>FLUSH PRIVILEGES;     #刷新权限  
 mysql>exit  
-`
+```
 
 10、创建新用户并授权   
-`
+```
 create user jfq_admin identified by 'jfq0707';   
 grant all privileges on jfq_online.* to jfq_admin@'%' identified by 'jfq0707';  
 flush privileges;  
 create user jfq001 identified by '20150707';  
 grant select, insert, update, delete on jfq_online.* TO jfq001@'%' identified by '20150707';  
 flush privileges;  
-`
+```
 
 #四、在服务器和本机之间传输文件  
 
