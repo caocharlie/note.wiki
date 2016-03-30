@@ -2,7 +2,7 @@
 
 1、下载jdk-8u65-linux-x64.tar.gz  
 `
-wget -c <code>http://download.oracle.com/otn-pub/java/jdk/8u65-b17/jdk-8u65-linux-x64.tar.gz</code>  
+wget -c http://download.oracle.com/otn-pub/java/jdk/8u65-b17/jdk-8u65-linux-x64.tar.gz
 `
 (注：如果下载不下来，建议使用迅雷下载，然后拷贝到Linux系统上。)  
 
@@ -14,10 +14,12 @@ sudo tar -zxvf ./jdk-8u65-linux-x64.tar.gz  -C /opt/java
 3、修改环境变量  
 vim ~/.bashrc  
 添加以下内容：  
+`
 export JAVA_HOME=/opt/java/jdk1.8.0_65  
 export JRE_HOME=${JAVA_HOME}/jre  
 export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib  
 export PATH=${JAVA_HOME}/bin:$PATH  
+`
 保存退出，输入以下命令使之立即生效。  
 source ~/.bashrc  
 
@@ -36,11 +38,13 @@ source ~/.bashrc
 3、配置  
     #vi /etc/profile  
 在里面添加如下内容  
+`
 export JAVA_HOME=/usr/java/jdk1.6.0_45  
 export JAVA_BIN=/usr/java/jdk1.6.0_45/bin  
 export PATH=$PATH:$JAVA_HOME/bin  
 export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar  
 export JAVA_HOME JAVA_BIN PATH CLASSPATH  
+`
 让/etc/profile文件修改后立即生效 ,可以使用如下命令:  
     # . /etc/profile或source /etc/profile  
 注意: . 和 /etc/profile 有空格.  
