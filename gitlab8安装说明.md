@@ -1,13 +1,14 @@
 ### 写在前面
   这里执行的指令都是copy自[gitlab官网](https://about.gitlab.com/downloads)或者[gitlab中文网](http://www.gitlab.cc/downloads)。  
-卸载gitlab  
+卸载旧版本gitlab  
 ```
 rpm -qa | grep -i gitlab
 gitlab-ce-7.14.3-ce.1.el7.x86_64.rpm
 rpm -e --nodeps gitlab-ce-7.14.3-ce.1.el7.x86_64.rpm
 rpm -qa | grep -i gitlab
 ps -ef|grep gitlab
-可能会有日志残留，可以手动删除或者直接reboot
+可能会有日志和剩余文件残留，可以手动删除
+find / -name gitlab
 ```
 
 ###一、安装依赖  
