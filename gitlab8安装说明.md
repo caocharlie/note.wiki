@@ -3,8 +3,8 @@
 卸载旧版本gitlab  
 ```
 rpm -qa | grep -i gitlab
-gitlab-ce-7.14.3-ce.1.el7.x86_64.rpm
-rpm -e --nodeps gitlab-ce-7.14.3-ce.1.el7.x86_64.rpm
+gitlab-ce-7.14.3-ce.1.el7.x86_64
+rpm -e --nodeps gitlab-ce-7.14.3-ce.1.el7.x86_64
 rpm -qa | grep -i gitlab
 ps -ef|grep gitlab
 可能会有日志和剩余文件残留，可以手动删除
