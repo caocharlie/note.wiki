@@ -40,20 +40,46 @@ sudo yum install gitlab-ce
 ```
 指令2：
 ```
-curl -LJO https://mirror.tuna.tsinghua.edu.cn/gitlab-ce/yum/el7/gitlab-ce-8.5.8-ce.0.el7.x86_64.rpm
-rpm -i gitlab-ce-8.5.8-ce.0.el7.x86_64.rpm
+curl -LJO https://mirror.tuna.tsinghua.edu.cn/gitlab-ce/yum/el7/gitlab-ce-8.6.2-ce.0.el7.x86_64.rpm
+rpm -i gitlab-ce-8.6.2-ce.0.el7.x86_64.rpm
 ```
 说明：
 1、执行指令1时，不管是按照官网还是中文网都显示连接超时或者404，所以采用网站推荐的第二种方法，即指令2的方式。  
 2、指令2去掉的url后面的download，理由未知，原因是加上download每次都下载失败。  
 
 ###三、安装并配置gitlab
-```
-sudo gitlab-ctl reconfigure
-```
+`sudo gitlab-ctl reconfigure`  
 说明：  
 1、安装后的位置应该是：/opt/gitlab  
 2、安装后可以使用以下帐号登录：root/5iveL!fe  
 
-###其他配置
-请参考[gitlab安装指南](https://github.com/account4github/note/wiki/gitlab%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)
+###四、配置工程生成的url和监听端口的配置文件如下：
+```
+/var/opt/gitlab/gitlab-rails/etc/gitlab.yml
+/var/opt/gitlab/gitlab-rails/etc/resque.yml
+/var/opt/gitlab/gitlab-rails/etc/database.yml
+/var/opt/gitlab/gitlab-shell/config.yml
+```
+重启指令：`gitlab-ctl restart`   
+
+###五、使用腾讯企业邮发邮件(7.5版本以后适用，不过我测试的时候有各种问题)
+`vim /etc/gitlab/gitlab.rb`  
+
+就可以了。内容如下，以腾讯企业邮箱为例：
+```
+gitlab_rails['smtp_enable'] = true
+gitlab_rails['smtp_address'] = "smtp.exmail.qq.com"
+gitlab_rails['smtp_port'] = 25
+gitlab_rails['smtp_user_name'] = "发送邮件的帐号"
+gitlab_rails['smtp_password'] = "发送邮件帐号的密码"
+gitlab_rails['smtp_domain'] = "smtp.qq.com"
+gitlab_rails['smtp_authentication'] = :plain
+gitlab_rails['smtp_enable_starttls_auto'] = true
+
+gitlab_rails['gitlab_email_from'] = "与发送邮件的帐号相同"
+user["git_user_email"] = "与发送邮件的帐号相同"
+```
+###备注
+1、有分支但不能合并，可以执行以下指令：
+`/opt/gitlab/bin/gitlab-rake cache:clear`  
+
