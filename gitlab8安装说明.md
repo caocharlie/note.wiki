@@ -65,7 +65,7 @@ rpm -i gitlab-ce-8.6.2-ce.0.el7.x86_64.rpm
 ###五、使用腾讯企业邮发邮件(7.5版本以后适用，不过我测试的时候有各种问题)
 `vim /etc/gitlab/gitlab.rb`  
 
-就可以了。内容如下，以腾讯企业邮箱为例：
+修改上面的文件，内容如下：
 ```
 gitlab_rails['smtp_enable'] = true
 gitlab_rails['smtp_address'] = "smtp.exmail.qq.com"
@@ -80,6 +80,6 @@ gitlab_rails['gitlab_email_from'] = "与发送邮件的帐号相同"
 user["git_user_email"] = "与发送邮件的帐号相同"
 ```
 ###备注
-1、有分支但不能合并，可以执行以下指令：
+1、有分支但不能合并，可以执行以下指令：  
 `/opt/gitlab/bin/gitlab-rake cache:clear`  
 
