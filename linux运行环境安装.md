@@ -1,9 +1,7 @@
 #一、安装JDK  
 
 1、下载jdk-8u65-linux-x64.tar.gz  
-`
-wget -c http://download.oracle.com/otn-pub/java/jdk/8u65-b17/jdk-8u65-linux-x64.tar.gz
-`
+`wget -c http://download.oracle.com/otn-pub/java/jdk/8u65-b17/jdk-8u65-linux-x64.tar.gz`  
 (注：如果下载不下来，建议使用迅雷下载，然后拷贝到Linux系统上。)  
 
 2、解压安装  
