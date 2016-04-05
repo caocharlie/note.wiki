@@ -79,6 +79,21 @@ gitlab_rails['smtp_enable_starttls_auto'] = true
 gitlab_rails['gitlab_email_from'] = "与发送邮件的帐号相同"
 user["git_user_email"] = "与发送邮件的帐号相同"
 ```
+
+###六、GitLab头像无法正常显示  
+原因：gravatar被墙  
+解决办法：  
+编辑 /etc/gitlab/gitlab.rb，将  
+`#gitlab_rails['gravatar_plain_url'] = 'http://www.gravatar.com/avatar/%{hash}?s=%{size}&d=identicon'`  
+
+修改为：  
+`gitlab_rails['gravatar_plain_url'] = 'http://gravatar.duoshuo.com/avatar/%{hash}?s=%{size}&d=identicon'`  
+
+然后在命令行执行：
+```
+sudo gitlab-ctl reconfigure 
+sudo gitlab-rake cache:clear RAILS_ENV=production
+```
 ###备注
 1、有分支但不能合并，可以执行以下指令：  
 `/opt/gitlab/bin/gitlab-rake cache:clear`  
