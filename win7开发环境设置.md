@@ -111,7 +111,7 @@ Comment ==> Types
 /**  
  * @ClassName: ${type_name}
  * @Description: ${todo}
- * @author caoshuo@sohu.com  
+ * @author email@sohu.com  
  * @date ${date} ${time}
  * @since V1.0 
  */
@@ -131,7 +131,7 @@ Code ==> New Java File
 /**  
  * @ClassName: ${type_name}
  * @Description: ${todo}
- * @author caoshuo@sohu.com  
+ * @author email@sohu.com  
  * @date ${date} ${time} 
  * @since V1.0 
  */  
