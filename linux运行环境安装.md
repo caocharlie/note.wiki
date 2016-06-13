@@ -73,40 +73,40 @@ Using JAVA_HOME: /usr/java/jdk1.6.0_01
 1、准备  
 系统版本：centos7.0 4核16G 64位操作系统   
 下载地址：http://dev.mysql.com/downloads/mysql/  
-数据库版本：mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz  
+数据库版本：mysql-5.6.29-linux-glibc2.5-x86_64.tar.gz  
 据说此包不再需要make编译源代码,之前有些低版本的需要先cmake,再make & make install  
 
 2、解压到/opt目录  
 cd /opt  
 tar -zxvf mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz  
-mv mysql-5.6.27-linux-glibc2.5-x86_64 mysql-5.6.27  
+mv mysql-5.6.27-linux-glibc2.5-x86_64 mysql-5.6.29  
 
 3、添加用户与组  
 groupadd mysql  
 useradd -r -g mysql mysql  
-chown -R mysql:mysql mysql-5.6.27  
+chown -R mysql:mysql mysql-5.6.29  
 
 4、安装数据库  
 su mysql  
-cd /opt/mysql-5.6.27/scripts  
-./mysql_install_db --user=mysql --basedir=/opt/mysql-5.6.27 --datadir=/opt/mysql-5.6.27/data  
+cd /opt/mysql-5.6.29/scripts  
+./mysql_install_db --user=mysql --basedir=/opt/mysql-5.6.29 --datadir=/opt/mysql-5.6.29/data  
 exit  
 
 5、修改配置文件  
 ```
-cd /opt/mysql-5.6.27/support-files  
+cd /opt/mysql-5.6.29/support-files  
 cp my-default.cnf /etc/my.cnf  
 cp mysql.server /etc/init.d/mysql  
 
 #修改文件中的两个变更值 （若mysql的安装目录是/usr/local/mysql,则可省略此步）
 vim /etc/init.d/mysql          
-basedir=/opt/mysql-5.6.27  
-datadir=/opt/mysql-5.6.27/data  
+basedir=/opt/mysql-5.6.29  
+datadir=/opt/mysql-5.6.29/data  
 ```
 
 6、配置环境变量  
 vi /etc/profile  
-export MYSQL_HOME="/opt/mysql-5.6.27"  
+export MYSQL_HOME="/opt/mysql-5.6.29"  
 export PATH="$PATH:$MYSQL_HOME/bin"  
 保存退出  
 
@@ -128,11 +128,11 @@ mysql>exit
 
 10、创建新用户并授权   
 ```
-create user jfq_admin identified by 'jfq0707';   
-grant all privileges on jfq_online.* to jfq_admin@'%' identified by 'jfq0707';  
+create user db_admin identified by 'abc0123';   
+grant all privileges on test.* to db_admin@'%' identified by 'abc0123';  
 flush privileges;  
-create user jfq001 identified by '20150707';  
-grant select, insert, update, delete on jfq_online.* TO jfq001@'%' identified by '20150707';  
+create user db_user01 identified by '12345678';  
+grant select, insert, update, delete, execute on test.* TO db_user01@'%' identified by '12345678';  
 flush privileges;  
 ```
 
