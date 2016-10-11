@@ -90,6 +90,9 @@ datadir="E:/dev-tools/mysql-5.6.26-winx64/data"
 character-set-server=utf8  
 default-storage-engine=INNODB  
 
+ps:如果是5.7及以上版本，可能需要使用以下指令生成data目录  
+mysqld --initialize-insecure --user=mysql
+
 2、安装MYSQL服务
 以管理员身份运行cmd（一定要用管理员身份运行，不然权限不够）
 执行指令：“cd E:\dev-tools\mysql-5.6.26-winx64\bin”和“e:”进入mysql的bin目录。
