@@ -2,23 +2,23 @@
 `SHOW VARIABLES WHERE Variable_name LIKE 'character\_set\_%' OR Variable_name LIKE 'collation%';`  
 
 2.修改my.cnf  
-`## add by xxx at 20151218`
-`[client]`
-`default-character-set = utf8mb4`
+`## add by xxx at 20151218`  
+`[client]`  
+`default-character-set = utf8mb4`  
 
-`[mysql]`
-`default-character-set = utf8mb4`
-`##dump时使用`
-`[mysqldump]`
-`user=root`
-`password=dbroot`
+`[mysql]`  
+`default-character-set = utf8mb4`  
+`##dump时使用`  
+`[mysqldump]`  
+`user=root`  
+`password=dbroot`  
 
-`[mysqld]`
-`character-set-client-handshake = FALSE`
-`character-set-server = utf8mb4`
-`collation-server = utf8mb4_unicode_ci`
-`init_connect='SET NAMES utf8mb4'`
-`max_allowed_packet = 50M`
+`[mysqld]`  
+`character-set-client-handshake = FALSE`  
+`character-set-server = utf8mb4`  
+`collation-server = utf8mb4_unicode_ci`  
+`init_connect='SET NAMES utf8mb4'`  
+`max_allowed_packet = 50M`  
 
 3.修改数据库字符集  
 `ALTER DATABASE db_name CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;`
