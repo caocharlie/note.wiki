@@ -25,3 +25,6 @@ firewall-cmd
 端口映射  
 `firewall-cmd --permanent --add-forward-port=port=33:proto=tcp:toport=22:toaddr=172.16.7.8`  
 `{:toport=<port>[-<port>]}  | :toaddr=<address>|   {:toport=<port>[-<port>]:totoaddr=<address>}`  
+
+软链文件上传和下载的目录  
+`ln -s /usr/local/university/upload/ /usr/local/apache-tomcat-7.0.63/webapps/university/assets/upload`  
