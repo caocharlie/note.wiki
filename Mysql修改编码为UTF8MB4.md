@@ -14,7 +14,8 @@
 `password=dbroot`  
 
 `[mysqld]`  
-`character-set-client-handshake = FALSE`  
+`##忽略客户端字符集设置，不论客户端是何种字符集，都按照init_connect中的设置进行使用`  
+`character-set-client-handshake = true`  
 `character-set-server = utf8mb4`  
 `collation-server = utf8mb4_unicode_ci`  
 `init_connect='SET NAMES utf8mb4'`  
