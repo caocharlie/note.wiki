@@ -33,4 +33,5 @@
     end $$  
       
     # 将语句分割符设置回 ';'  
-    DELIMITER ;  `
+    DELIMITER ;  
+`
