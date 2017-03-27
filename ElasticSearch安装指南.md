@@ -35,7 +35,7 @@ cd elasticsearch-5.2.2/bin
 ```
  - 后台启动
 ```
-./elasticsearch -d
+nohup ./elasticsearch > ../logs/elasticsearch.log 2>&1 &
 ```
 
 
