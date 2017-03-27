@@ -33,7 +33,10 @@ su elsearch
 cd elasticsearch-5.2.2/bin
 ./elasticsearch
 ```
-
+ - 后台启动
+```
+./elasticsearch -d
+```
 
 
 参考：  
