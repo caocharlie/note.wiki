@@ -40,8 +40,8 @@ cd elasticsearch-5.2.2/bin
 
 
 参考：  
-[!安装](https://endymecy.gitbooks.io/elasticsearch-guide-chinese/content/index.html)  
-[!root用户](https://my.oschina.net/topeagle/blog/591451?fromerr=mzOr2qzZ)  
+[安装](https://endymecy.gitbooks.io/elasticsearch-guide-chinese/content/index.html)  
+[root用户](https://my.oschina.net/topeagle/blog/591451?fromerr=mzOr2qzZ)  
 
 
 
