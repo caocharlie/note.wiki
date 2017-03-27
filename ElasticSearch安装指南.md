@@ -14,8 +14,8 @@ tar -zxvf elasticsearch-5.2.2.tar.gz
 cannot run elasticsearch as root
 ```
 
- - 这是出于系统安全考虑设置的条件。由于ElasticSearch可以接收用户输入的脚本并且执行，为了系统安全考虑， 
-建议创建一个单独的用户用来运行ElasticSearch
+ - 这是出于系统安全考虑设置的条件。由于ElasticSearch可以接收用户输入的脚本并且执行，  
+为了系统安全考虑， 建议创建一个单独的用户用来运行ElasticSearch
 
  - 创建elsearch用户组及elsearch用户
 ```
