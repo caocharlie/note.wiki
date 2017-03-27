@@ -83,7 +83,7 @@ from
 ```
  - 使用新建的conf文件启动logstash
 ```
-bin/logstash -f xxx.conf
+nohup ./logstash -f xxx.conf > ../logs/logstash.log 2>&1 &
 ```
 
 参考：  
