@@ -87,6 +87,6 @@ bin/logstash -f xxx.conf
 ```
 
 参考：  
-[利用logstash的logstash-input-jdbc插件实现mysql增量导入ES的介绍](http://www.bbsmax.com/A/nAJv9BAYzr/)
-[ElasticSearch5+logstash的logstash-input-jdbc实现mysql数据同步](http://blog.csdn.net/yeyuma/article/details/50240595)
-[logstash input jdbc连接数据库](http://www.cnblogs.com/licongyu/p/5383334.html)
+[利用logstash的logstash-input-jdbc插件实现mysql增量导入ES的介绍](http://www.bbsmax.com/A/nAJv9BAYzr/)  
+[ElasticSearch5+logstash的logstash-input-jdbc实现mysql数据同步](http://blog.csdn.net/yeyuma/article/details/50240595)  
+[logstash input jdbc连接数据库](http://www.cnblogs.com/licongyu/p/5383334.html)  
