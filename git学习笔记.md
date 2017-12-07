@@ -43,7 +43,7 @@ Master分支不允许提交代码，只能从Feature合并。
 二、相关git指令  
 
 2.1、工程初始化  
-mkdir gittest01  
+mkdir demo1
 git init  
 
 2.2、查看工作空间状态  
@@ -59,7 +59,7 @@ git add -A 是上面两个功能的合集（git add --all的缩写）
 git commit -m "add index.html"  
 
 2.5、连接并推送到远程仓库  
-git remote add origin git@gogs.jwops.cn:shuocao/gittest01.git  
+git remote add origin git@github.com:caocharlie/demo1.git 
 git push [-u] origin master  
 
 2.6、创建、切换分支并检出代码  
