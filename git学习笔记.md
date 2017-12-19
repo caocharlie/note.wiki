@@ -75,6 +75,11 @@ git merge --no-ff -m "merge with dev" dev
 2.8、打标签并推送所有标签到远程  
 git tag -a v1.0 -m "v1.0 develop"  
 git push origin --tags  
+
+2.9、删除分支  
+git branch -r -d origin/branch-name    
+git push origin :branch-name  
+
   
 
 
