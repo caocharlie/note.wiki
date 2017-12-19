@@ -62,7 +62,9 @@ git commit -m "add index.html"
 git remote add origin git@github.com:caocharlie/demo1.git 
 git push [-u] origin master  
 
-2.6、创建、切换分支并检出代码  
+2.6、查看、创建、切换分支并检出代码  
+git branch -a
+git fetch(用fetch命令更新remote索引)
 git checkout -b dev [origin/dev]  
 git checkout -t origin/dev(等同于上面的指令)  
 git checkout dev  
