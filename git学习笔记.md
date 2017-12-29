@@ -59,8 +59,7 @@ git add -A 是上面两个功能的合集（git add --all的缩写）
 git commit -m "add index.html"  
 
 2.5、连接并推送到远程仓库   
-git remote add origin   
-git@github.com:caocharlie/demo1.git    
+git remote add origin git@github.com:caocharlie/demo1.git    
 git push [-u] origin master    
 
 2.6、查看、创建、切换分支并检出代码  
