@@ -58,23 +58,24 @@ git add -A 是上面两个功能的合集（git add --all的缩写）
 2.4、提交到本地仓库  
 git commit -m "add index.html"  
 
-2.5、连接并推送到远程仓库  
-git remote add origin git@github.com:caocharlie/demo1.git 
-git push [-u] origin master  
+2.5、连接并推送到远程仓库   
+git remote add origin   
+git@github.com:caocharlie/demo1.git    
+git push [-u] origin master    
 
 2.6、查看、创建、切换分支并检出代码  
-git branch -a
-git fetch(用fetch命令更新remote索引)
-git checkout -b dev [origin/dev]  
-git checkout -t origin/dev(等同于上面的指令)  
-git checkout dev  
+git branch -a  
+git fetch(用fetch命令更新remote索引)  
+git checkout -b dev [origin/dev]    
+git checkout -t origin/dev(等同于上面的指令)    
+git checkout dev    
 
-2.7、合并指定分支到当前分支 
-git merge --no-ff -m "merge with dev" dev  
+2.7、合并指定分支到当前分支   
+git merge --no-ff -m "merge with dev" dev   
 
-2.8、打标签并推送所有标签到远程  
-git tag -a v1.0 -m "v1.0 develop"  
-git push origin --tags  
+2.8、打标签并推送所有标签到远程    
+git tag -a v1.0 -m "v1.0 develop"    
+git push origin --tags    
 
 2.9、删除分支  
 git branch -r -d origin/branch-name    
