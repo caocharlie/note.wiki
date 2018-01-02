@@ -66,7 +66,7 @@ Using CATALINA_HOME: /usr/local/tomcat
 Using CATALINA_TEMDIR: /usr/local/tomcat/temp  
 Using JAVA_HOME: /usr/java/jdk1.6.0_01  
 
-到此tomcat已经安装完成，现在使用浏览器访问 http://localhost:8080，出现tomcat默认页面，说明已经安装成功。  
+到此tomcat已经安装完成，现在执行 curl http://localhost:8080，出现tomcat默认页面，说明已经安装成功。  
 
 #三、安装MYSQL  
 
