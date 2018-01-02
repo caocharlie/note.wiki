@@ -71,15 +71,15 @@ Using JAVA_HOME: /usr/java/jdk1.6.0_01
 #三、安装MYSQL  
 
 1、准备  
-系统版本：centos7.0 4核16G 64位操作系统   
+系统版本：centos7.0 4核16G 64位操作系统(注意:64位系统要对应安装64位数据库)   
 下载地址：http://dev.mysql.com/downloads/mysql/  
 数据库版本：mysql-5.6.29-linux-glibc2.5-x86_64.tar.gz  
 据说此包不再需要make编译源代码,之前有些低版本的需要先cmake,再make & make install  
 
 2、解压到/opt目录  
 cd /opt  
-tar -zxvf mysql-5.6.27-linux-glibc2.5-x86_64.tar.gz  
-mv mysql-5.6.27-linux-glibc2.5-x86_64 mysql-5.6.29  
+tar -zxvf mysql-5.6.29-linux-glibc2.5-x86_64.tar.gz  
+mv mysql-5.6.29-linux-glibc2.5-x86_64 mysql-5.6.29  
 
 3、添加用户与组  
 groupadd mysql  
