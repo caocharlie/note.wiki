@@ -1,14 +1,11 @@
 
-CMS名称	|项目地址	|前端技术选型	|后端技术选型	|其他说明  
-PublicCMS	|https://www.publiccms.com/|	
+|CMS名称	|项目地址	|前端技术选型	|后端技术选型	|其他说明|  
+|PublicCMS	|https://www.publiccms.com/|	
 Freemarker、DWZ UI、
-
-Ueditor、Echarts
+Ueditor、Echarts|  
 
 Spring、SpringMvc、
-
 mybatis、Hibernate、
-
 Quartz
 
 |非商用免费
@@ -19,12 +16,12 @@ Quartz
 
 往期版本声明为MIT开源协议
 
-较为详尽的技术文档和使用文档。  
+较为详尽的技术文档和使用文档。|  
 
-FreeCMS	http://www.freeteam.cn/	Freemarker、	
-Spring、SpringMvc、
+|FreeCMS	|http://www.freeteam.cn/	|Freemarker、	
+|Spring、SpringMvc、
 
-mybatis
+mybatis|
 
 免费版需保留FreeCMS的版权标识
 
@@ -34,7 +31,7 @@ mybatis
 
 免费版技术陈旧 Struts2+mybatis。
 
-商业版可以提供源码。
+商业版可以提供源码。|  
 
 CicadasCMS	https://gitee.com/westboy/CicadasCMS	
 Beetl
