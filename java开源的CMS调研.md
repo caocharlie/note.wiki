@@ -6,10 +6,13 @@
 <th>其他说明</th>
 </tr>
 <tr>
-<td>CMS名称</td>
-<td>项目地址</td>
-<td>技术选型</td>
-<td>其他说明</td>
+<td>PublicCMS</td>
+<td>https://www.publiccms.com/</td>
+<td>Freemarker、DWZ UI、Ueditor、Echarts、Spring、mybatis、Hibernate、Quart</td>
+<td>非商用免费<br/>商用付费，每个站点4、5000<br/>
+目前的版本开源，个人免费、商业收费授权<br/>
+往期版本声明为MIT开源协议<br/>
+较为详尽的技术文档和使用文档。</td>
 </tr>
 <tr>
 <td>CMS名称</td>
