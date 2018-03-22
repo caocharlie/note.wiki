@@ -24,7 +24,7 @@
 24、[自动备份mysql数据库](https://github.com/caocharlie/note/wiki/%E8%87%AA%E5%8A%A8%E5%A4%87%E4%BB%BDmysql%E6%95%B0%E6%8D%AE%E5%BA%93)  
 25、[Mysql Event](https://github.com/caocharlie/note/wiki/Mysql-Event)  
 26、[mysql优化](https://github.com/caocharlie/note/wiki/mysql%E4%BC%98%E5%8C%96)  
-27、[软件安装]()  
+27、[软件安装](https://github.com/caocharlie/note/wiki/%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85)  
 28、[预留2]()  
 29、[预留3]()  
 30、[预留4]()  
