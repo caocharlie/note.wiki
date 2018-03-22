@@ -1,6 +1,6 @@
 
-CMS名称	项目地址	前端技术选型	后端技术选型	其他说明
-PublicCMS	https://www.publiccms.com/	
+CMS名称	|项目地址	|前端技术选型	|后端技术选型	|其他说明  
+PublicCMS	|https://www.publiccms.com/|	
 Freemarker、DWZ UI、
 
 Ueditor、Echarts
@@ -11,7 +11,7 @@ mybatis、Hibernate、
 
 Quartz
 
-非商用免费
+|非商用免费
 
 商用付费，每个站点4、5000
 
@@ -19,7 +19,7 @@ Quartz
 
 往期版本声明为MIT开源协议
 
-较为详尽的技术文档和使用文档。
+较为详尽的技术文档和使用文档。  
 
 FreeCMS	http://www.freeteam.cn/	Freemarker、	
 Spring、SpringMvc、
