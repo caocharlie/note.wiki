@@ -30,7 +30,21 @@
       brew install node会安装node和npm。  
       之后再：npm install bower -g 和 rake bower:install。
 
+10、
 
+手动创建rsa密钥及测试链接git服务器指令：  
+git config --global user.name Charlie  
+git config --global user.email charlie@qq.com  
+git config --global --list   
+
+ssh-keygen -b 2048 -t rsa -C "charlie@qq.com"  
+
+ssh-agent bash  
+ssh-add ~/.ssh/id_rsa  
+clip < ~/.ssh/id_rsa.pub  
+
+ssh -T git@gogs.jwops.cn  
+yesy  
 
 
 
