@@ -64,23 +64,7 @@ OS name: "windows 7", version: "6.1", arch: "amd64", family: "windows"
 打开maven安装目录conf下的settings.xml文件，修改本地资源库地址：<localRepository>E:\workspace4mvn</localRepository>
 
 
-**五、Eclipse插件配置**
-
-如为特殊说明，配置方式均为link文件。
-links文件夹在eclipse安装目录。里面存放所有的link文件。
-link文件内容格式为：path=myplugins/xxx
-插件的jar包保存在myplugins/xxx/eclipse/plugins文件夹中。
-
-1、easyexplore
-虽然路径和名称都是easyexplore，但实际使用的jar包是ExploreFS_1.0.0.jar。
-不知道为什么，使用其他文件和路径名，就不能显示。
-
-2、maven
-需要同时在eclipse中进行maven的添加和本地maven库的关联。
-
-配置完插件后，记得重启eclipse以使插件生效。
-
-**六、安装MySQL**
+**五、安装MySQL**
 
 1、修改MYSQL配置文件
 打开mysql的my-devault.ini，在最下面添加如下内容：  
@@ -104,38 +88,3 @@ net start mysql
 MySQL 服务正在启动 .
 MySQL 服务已经启动成功。
 
-**七、设置eclipse的注释模板**
-
-1、菜单位置：Window --> Preferences --> Java --> Code Style --> Code Templates
-
-2、类注释
-Comment ==> Types  
-```
-/**  
- * @ClassName: ${type_name}
- * @Description: ${todo}
- * @author email@sohu.com  
- * @date ${date} ${time}
- * @since V1.0 
- */
- ```
-3、方法注释
-Comment ==> Methods  
-```
-/**
- * @Title: ${enclosing_method}
- * @Description: ${todo}
- * ${tags}
- */
-```
-4、新文件的注释
-Code ==> New Java File  
-```
-/**  
- * @ClassName: ${type_name}
- * @Description: ${todo}
- * @author email@sohu.com  
- * @date ${date} ${time} 
- * @since V1.0 
- */  
-```
