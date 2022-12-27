@@ -16,9 +16,11 @@
 地址：http://maven.apache.org/download.cgi  
 安装：http://maven.apache.org/install.html  
 或者下载后，执行：tar -xzvf指令。解压到指定目录。  
-然后再执行：export PATH=/Users/jfq002/dev-tools/apache-maven-3.3.3/bin:$PATH  
+然后再执行：export PATH=/Users/jfq002/dev-tools/apache-maven-3.3.3/bin:$PATH    
+最好还是修改~/.zprofile文件。这样每次打开终端窗口都生效。    
 安装之后，执行：mvn -v可查看安装情况。  
-另，此时可以将<localRepository>修改为自定义的本地目录“/Users/jfq002/workspace4mvn”。  
+另，此时可以将<localRepository>修改为自定义的本地目录“/Users/jfq002/Documents/worksp4mvn”。    '
+<localRepository>/Users/jfq002/Documents/worksp4mvn</localRepository>    
 
 5、安装egit插件  
 地址：http://download.eclipse.org/egit/updates/  
@@ -29,13 +31,12 @@
 Preferences > Team > Git > Configuration  
 里面增加：user.name和user.email。  
 
-6、安装git  
-先安装homebrew：
-/bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"  
-/bin/bash -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)" 
-暂时失败了！！！  
- 
-再安装git：brew install git  
+6、安装git    
+先安装homebrew：    
+/bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"      
+如果出现Checksum mismatch的错误提示，是说ruby包的md5值不对，可以删除指定的ruby tar包。     
+然后再执行一下homebrew的指令，比如：brew ls 就重新下载安装了。    
+最后再安装git：brew install git。执行完成后试试git --version指令。能出来版本号就行了。    
 
 7、总结：  
 mac上安装看似简单于win7，但移植起来似乎不是很爽。
