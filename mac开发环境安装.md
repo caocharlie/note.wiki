@@ -29,5 +29,13 @@
 Preferences > Team > Git > Configuration  
 里面增加：user.name和user.email。  
 
-6、总结：  
+6、安装git  
+先安装homebrew：
+/bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"  
+/bin/bash -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)" 
+暂时失败了！！！  
+ 
+再安装git：brew install git  
+
+7、总结：  
 mac上安装看似简单于win7，但移植起来似乎不是很爽。
